@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "express": "^5.1.0",
+    "node": "^25.0.0"
+  },
+  "name": "express-blog-routing",
+  "version": "1.0.0",
+  "description": "routing with express",
+  "main": "app.js",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "watch": "nodemon app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Giuseppe11S/express-blog-routing.git"
+  },
+  "author": "Giuseppe11S",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Giuseppe11S/express-blog-routing/issues"
+  },
+  "homepage": "https://github.com/Giuseppe11S/express-blog-routing#readme"
+}
